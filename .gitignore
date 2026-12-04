@@ -1,0 +1,34 @@
+# Secrets und lokale Konfiguration
+*.env
+.env*
+secrets/
+*.secret
+*.pfx
+*.pem
+*.key
+*.cer
+*.publishsettings
+*.azureauth
+config.local.*
+
+# Daten (Testbenutzer-Listen usw. nur als *.example.csv einchecken)
+*.csv
+!*.example.csv
+
+# Bicep/ARM-Build und Parameter mit echten Werten
+*.parameters.local.json
+bicepconfig.local.json
+
+# Intune-Pakete und Exporte
+*.intunewin
+exports/
+
+# Logs und Ablagen
+*.log
+transcripts/
+
+# Editor und Betriebssystem
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
